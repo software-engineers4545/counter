@@ -1,0 +1,121 @@
+* {
+    user-select: none;
+}
+
+body {
+    justify-content: center;
+    display: flex;
+    place-items: center;
+    background: #555;
+    height: 100vh;
+}
+
+.counter {
+    height: 180px;
+    width: 120px;
+    border: 4px ridge #000;
+    border-radius: 20px;
+    background: linear-gradient(to top right, #666, #222);
+    display: none;
+    grid-template-rows: repeat(1, 4px);
+    padding: 30px;
+    justify-content: center;
+    place-items: center;
+    box-shadow: 10px 10px 8px #000;
+    transform: scale(1.3);
+    transition: all 1s;
+}
+
+.display {
+    margin-top: 20px;
+    height: 20px;
+    width: 120px;
+    border: 3px inset #000;
+    font-size: 22px;
+    text-align: right;
+    padding: 10px;
+    font-weight: 777;
+    color: #fff;
+    background: #444;
+    font-family: Times New Roman;
+    box-shadow: inset 3px 3px 4px #000;
+}
+
+.operation {
+    margin-top: 30px;
+    height: 100px;
+    width: 130px;
+    display: flex;
+    margin-left: 15px;
+    place-items: center;
+    justify-content: center;
+}
+
+.add {
+    margin-left: 10px;
+    height: 60px;
+    width: 60px;
+    display: flex;
+    place-items: center;
+    justify-content: center;
+    border: 3px outset #000;
+    border-radius: 50%;
+    font-size: 40px;
+    transform: scale(0.9);
+    background: #666;
+    box-shadow: 6px 6px 8px #000;
+    transition: all 0.5s;
+}
+
+.add:active {
+    transform: scale(0.8);
+    background: #444;
+}
+
+.reset {
+    height: 20px;
+    width: 20px;
+    border: 50%;
+    border: 2px outset #000;
+    border-radius: 50%;
+    place-items: center;
+    display: flex;
+    justify-content: center;
+    background: red;
+    color: white;
+    margin-bottom: 0;
+    margin-top: 30px;
+    transform: scale(0.99);
+    text-align: center;
+    box-shadow: 4px 4px 8px #000;
+    margin-left: 8px;
+    transition: all 0.3s;
+}
+
+.reset:active {
+    transform: scale(0.8);
+    background: #CE0000;
+}
+
+#name {
+    margin-top: 0;
+    font-size: 16px;
+    font-weight: 666;
+}
+
+.splash {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 888;
+    animation: hide 2.1s linear 1;
+    place-items: center;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+}
+
+@keyframes hide {
+    100% {
+        color: transparent;
+    }
+}
